@@ -1,0 +1,447 @@
+[
+  { "id": 1, "title": "Java Developer", "company": "Infosys", "location": "Bangalore", "experience": "Fresher", "type": "Full-Time", "salary": "4 LPA", "description": "Develop and maintain Java-based enterprise applications.", "eligibility": ["CS/IT degree", "Core Java", "Basic SQL"] },
+
+  { "id": 2, "title": "Frontend Developer", "company": "TCS", "location": "Chennai", "experience": "1-3 Years", "type": "Full-Time", "salary": "5 LPA", "description": "Build responsive and user-friendly web interfaces.", "eligibility": ["HTML, CSS, JS", "Responsive design", "UI skills"] },
+
+  { "id": 3, "title": "Backend Developer", "company": "Wipro", "location": "Hyderabad", "experience": "2-4 Years", "type": "Full-Time", "salary": "6 LPA", "description": "Design backend services and REST APIs.", "eligibility": ["Java/Python", "API development", "Databases"] },
+
+  { "id": 4, "title": "Full Stack Developer", "company": "Accenture", "location": "Pune", "experience": "Fresher", "type": "Full-Time", "salary": "4.5 LPA", "description": "Work on frontend and backend application modules.", "eligibility": ["HTML/CSS/JS", "Java basics", "Problem solving"] },
+
+  { "id": 5, "title": "Software Engineer", "company": "Cognizant", "location": "Bangalore", "experience": "1-2 Years", "type": "Full-Time", "salary": "5 LPA", "description": "Design and develop scalable software systems.", "eligibility": ["Programming skills", "SDLC knowledge", "Debugging"] },
+
+  { "id": 6, "title": "UI Developer", "company": "HCL", "location": "Noida", "experience": "2-3 Years", "type": "Full-Time", "salary": "6 LPA", "description": "Create visually appealing and accessible UI designs.", "eligibility": ["HTML/CSS", "JavaScript", "UI frameworks"] },
+
+  { "id": 7, "title": "Python Developer", "company": "Tech Mahindra", "location": "Hyderabad", "experience": "Fresher", "type": "Full-Time", "salary": "4 LPA", "description": "Develop backend logic using Python.", "eligibility": ["Python basics", "OOP concepts", "Logical thinking"] },
+
+  { "id": 8, "title": "React Developer", "company": "Zoho", "location": "Chennai", "experience": "1-3 Years", "type": "Full-Time", "salary": "7 LPA", "description": "Build dynamic single-page applications using React.", "eligibility": ["React.js", "JavaScript", "REST APIs"] },
+
+  { "id": 9, "title": "Web Developer", "company": "Freshworks", "location": "Bangalore", "experience": "Fresher", "type": "Internship", "salary": "15K / Month", "description": "Assist in developing web applications.", "eligibility": ["HTML/CSS", "JS basics", "Eagerness to learn"] },
+
+  { "id": 10, "title": "Spring Boot Developer", "company": "Capgemini", "location": "Mumbai", "experience": "2-4 Years", "type": "Full-Time", "salary": "8 LPA", "description": "Develop microservices using Spring Boot.", "eligibility": ["Spring Boot", "Java", "REST APIs"] },
+
+  { "id": 11, "title": "Angular Developer", "company": "IBM", "location": "Bangalore", "experience": "3-5 Years", "type": "Full-Time", "salary": "10 LPA", "description": "Create enterprise SPAs using Angular.", "eligibility": ["Angular", "TypeScript", "UI architecture"] },
+
+  { "id": 12, "title": "Node.js Developer", "company": "Mindtree", "location": "Pune", "experience": "2-4 Years", "type": "Full-Time", "salary": "7 LPA", "description": "Build server-side applications with Node.js.", "eligibility": ["Node.js", "Express", "MongoDB"] },
+
+  { "id": 13, "title": "Software Tester", "company": "L&T", "location": "Chennai", "experience": "Fresher", "type": "Full-Time", "salary": "3.5 LPA", "description": "Perform manual testing on software products.", "eligibility": ["Testing basics", "Bug reporting", "Attention to detail"] },
+
+  { "id": 14, "title": "Automation Tester", "company": "Hexaware", "location": "Navi Mumbai", "experience": "1-3 Years", "type": "Full-Time", "salary": "5.5 LPA", "description": "Automate test cases using testing tools.", "eligibility": ["Selenium", "Java", "Automation frameworks"] },
+
+  { "id": 15, "title": "DevOps Engineer", "company": "Amazon", "location": "Hyderabad", "experience": "3-5 Years", "type": "Full-Time", "salary": "12 LPA", "description": "Maintain CI/CD pipelines and cloud systems.", "eligibility": ["AWS", "Docker", "CI/CD"] },
+
+  { "id": 16, "title": "Cloud Engineer", "company": "Google", "location": "Bangalore", "experience": "4-6 Years", "type": "Full-Time", "salary": "18 LPA", "description": "Design and manage cloud infrastructure.", "eligibility": ["Cloud platforms", "Linux", "Networking"] },
+
+  { "id": 17, "title": "Data Analyst", "company": "Deloitte", "location": "Pune", "experience": "1-3 Years", "type": "Full-Time", "salary": "6 LPA", "description": "Analyze and visualize business data.", "eligibility": ["SQL", "Excel", "Data visualization"] },
+
+  { "id": 18, "title": "Data Scientist", "company": "Microsoft", "location": "Hyderabad", "experience": "3-5 Years", "type": "Full-Time", "salary": "15 LPA", "description": "Build predictive models using data.", "eligibility": ["Python", "ML concepts", "Statistics"] },
+
+  { "id": 19, "title": "Business Analyst", "company": "EY", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "8 LPA", "description": "Translate business needs into technical requirements.", "eligibility": ["Business analysis", "Documentation", "Stakeholder management"] },
+
+  { "id": 20, "title": "System Engineer", "company": "Infosys", "location": "Mysore", "experience": "Fresher", "type": "Full-Time", "salary": "3.6 LPA", "description": "Support and maintain IT systems.", "eligibility": ["Networking basics", "OS concepts", "Technical aptitude"] },
+
+{ "id": 21, "title": "Mobile App Developer", "company": "Samsung", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "9 LPA", "description": "Develop Android and iOS mobile applications.", "eligibility": ["Java/Kotlin", "Flutter/React Native", "Mobile UI"] },
+
+  { "id": 22, "title": "Android Developer", "company": "Paytm", "location": "Noida", "experience": "1-3 Years", "type": "Full-Time", "salary": "8 LPA", "description": "Build and maintain Android applications.", "eligibility": ["Android SDK", "Java/Kotlin", "REST APIs"] },
+
+  { "id": 23, "title": "iOS Developer", "company": "Swiggy", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "10 LPA", "description": "Develop iOS applications using Swift.", "eligibility": ["Swift", "iOS SDK", "App Store guidelines"] },
+
+  { "id": 24, "title": "UI/UX Designer", "company": "Flipkart", "location": "Bangalore", "experience": "2-5 Years", "type": "Full-Time", "salary": "9 LPA", "description": "Design intuitive user experiences and interfaces.", "eligibility": ["Figma", "Wireframing", "User research"] },
+
+  { "id": 25, "title": "Graphic Designer", "company": "Byju's", "location": "Bangalore", "experience": "1-3 Years", "type": "Full-Time", "salary": "5 LPA", "description": "Create visual content for digital platforms.", "eligibility": ["Photoshop", "Illustrator", "Creativity"] },
+
+  { "id": 26, "title": "Digital Marketing Executive", "company": "Zomato", "location": "Gurgaon", "experience": "1-2 Years", "type": "Full-Time", "salary": "4.5 LPA", "description": "Manage online marketing campaigns.", "eligibility": ["SEO/SEM", "Social media", "Analytics"] },
+
+  { "id": 27, "title": "SEO Specialist", "company": "PolicyBazaar", "location": "Gurgaon", "experience": "2-4 Years", "type": "Full-Time", "salary": "6 LPA", "description": "Improve website search engine rankings.", "eligibility": ["SEO tools", "Keyword research", "Analytics"] },
+
+  { "id": 28, "title": "Content Writer", "company": "Pepperfry", "location": "Mumbai", "experience": "1-3 Years", "type": "Full-Time", "salary": "4 LPA", "description": "Write blogs and marketing content.", "eligibility": ["Writing skills", "SEO basics", "Creativity"] },
+
+  { "id": 29, "title": "Technical Writer", "company": "Oracle", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "7 LPA", "description": "Create technical documentation and manuals.", "eligibility": ["Technical writing", "Documentation tools", "Clarity"] },
+
+  { "id": 30, "title": "Product Manager", "company": "Meesho", "location": "Bangalore", "experience": "4-6 Years", "type": "Full-Time", "salary": "14 LPA", "description": "Define product vision and roadmap.", "eligibility": ["Product strategy", "Analytics", "Stakeholder management"] },
+
+  { "id": 31, "title": "Project Coordinator", "company": "Infosys", "location": "Trivandrum", "experience": "1-3 Years", "type": "Full-Time", "salary": "5 LPA", "description": "Coordinate project activities and schedules.", "eligibility": ["Communication", "Project tracking", "MS Office"] },
+
+  { "id": 32, "title": "IT Support Engineer", "company": "HP", "location": "Bangalore", "experience": "Fresher", "type": "Full-Time", "salary": "3.8 LPA", "description": "Provide technical support and troubleshooting.", "eligibility": ["Hardware basics", "Networking", "Customer support"] },
+
+  { "id": 33, "title": "Network Engineer", "company": "Cisco", "location": "Chennai", "experience": "2-4 Years", "type": "Full-Time", "salary": "8 LPA", "description": "Manage and configure network systems.", "eligibility": ["Networking", "CCNA", "Routing & Switching"] },
+
+  { "id": 34, "title": "Cyber Security Analyst", "company": "KPMG", "location": "Bangalore", "experience": "2-5 Years", "type": "Full-Time", "salary": "9 LPA", "description": "Monitor and secure IT systems.", "eligibility": ["Security tools", "Threat analysis", "Networking"] },
+
+  { "id": 35, "title": "Ethical Hacker", "company": "Tata Advanced Systems", "location": "Hyderabad", "experience": "3-5 Years", "type": "Full-Time", "salary": "11 LPA", "description": "Identify vulnerabilities through penetration testing.", "eligibility": ["Ethical hacking", "Linux", "Security protocols"] },
+
+  { "id": 36, "title": "AI Engineer", "company": "NVIDIA", "location": "Pune", "experience": "3-6 Years", "type": "Full-Time", "salary": "16 LPA", "description": "Develop AI-driven applications.", "eligibility": ["Python", "Deep Learning", "AI frameworks"] },
+
+  { "id": 37, "title": "Machine Learning Engineer", "company": "Intel", "location": "Bangalore", "experience": "3-5 Years", "type": "Full-Time", "salary": "14 LPA", "description": "Build and deploy ML models.", "eligibility": ["ML algorithms", "Python", "Data handling"] },
+
+  { "id": 38, "title": "Database Administrator", "company": "SAP", "location": "Bangalore", "experience": "4-6 Years", "type": "Full-Time", "salary": "12 LPA", "description": "Maintain and optimize databases.", "eligibility": ["SQL", "Database tuning", "Backup & recovery"] },
+
+  { "id": 39, "title": "HR Executive", "company": "Reliance", "location": "Mumbai", "experience": "1-3 Years", "type": "Full-Time", "salary": "4.5 LPA", "description": "Manage recruitment and employee relations.", "eligibility": ["HR processes", "Communication", "MS Excel"] },
+
+  { "id": 40, "title": "Recruitment Consultant", "company": "Randstad", "location": "Chennai", "experience": "2-4 Years", "type": "Full-Time", "salary": "6 LPA", "description": "Handle end-to-end recruitment cycles.", "eligibility": ["Hiring skills", "Interviewing", "Client coordination"] },
+  
+    { "id": 41, "title": "Blockchain Developer", "company": "Polygon", "location": "Bangalore", "experience": "2-5 Years", "type": "Full-Time", "salary": "15 LPA", "description": "Develop decentralized applications and smart contracts.", "eligibility": ["Blockchain basics", "Solidity", "Ethereum"] },
+
+  { "id": 42, "title": "Game Developer", "company": "Ubisoft", "location": "Pune", "experience": "1-3 Years", "type": "Full-Time", "salary": "7 LPA", "description": "Design and develop interactive games.", "eligibility": ["C++/C#", "Game engines", "Problem solving"] },
+
+  { "id": 43, "title": "AR/VR Developer", "company": "TCS", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "9 LPA", "description": "Build immersive AR and VR experiences.", "eligibility": ["Unity", "AR/VR SDKs", "3D concepts"] },
+
+  { "id": 44, "title": "Robotics Engineer", "company": "Bosch", "location": "Coimbatore", "experience": "3-6 Years", "type": "Full-Time", "salary": "12 LPA", "description": "Develop and maintain robotic systems.", "eligibility": ["Robotics", "Embedded systems", "Automation"] },
+
+  { "id": 45, "title": "Embedded Systems Engineer", "company": "Qualcomm", "location": "Hyderabad", "experience": "2-5 Years", "type": "Full-Time", "salary": "11 LPA", "description": "Work on firmware and embedded software.", "eligibility": ["C/C++", "Microcontrollers", "RTOS"] },
+
+  { "id": 46, "title": "IoT Engineer", "company": "Siemens", "location": "Bangalore", "experience": "2-4 Years", "type": "Full-Time", "salary": "10 LPA", "description": "Develop IoT-based smart solutions.", "eligibility": ["IoT protocols", "Sensors", "Cloud integration"] },
+
+  { "id": 47, "title": "Site Reliability Engineer", "company": "Uber", "location": "Hyderabad", "experience": "4-7 Years", "type": "Full-Time", "salary": "18 LPA", "description": "Ensure system reliability and scalability.", "eligibility": ["Linux", "Monitoring", "Cloud systems"] },
+
+  { "id": 48, "title": "Quality Analyst", "company": "Infosys", "location": "Chandigarh", "experience": "Fresher", "type": "Full-Time", "salary": "3.5 LPA", "description": "Ensure product quality through testing.", "eligibility": ["Testing fundamentals", "Documentation", "Attention to detail"] },
+
+  { "id": 49, "title": "Technical Support Executive", "company": "Dell", "location": "Bangalore", "experience": "0-2 Years", "type": "Full-Time", "salary": "4 LPA", "description": "Provide technical assistance to customers.", "eligibility": ["Customer support", "Technical knowledge", "Communication"] },
+
+  { "id": 50, "title": "Operations Analyst", "company": "JP Morgan", "location": "Mumbai", "experience": "2-4 Years", "type": "Full-Time", "salary": "7.5 LPA", "description": "Analyze and optimize operational processes.", "eligibility": ["Data analysis", "Excel", "Process improvement"] },
+  {
+    "id": 51,
+    "title": "Java Developer",
+    "company": "Infosys",
+    "location": "Chennai",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "5 LPA",
+    "description": "Enhance and support Java-based applications for enterprise clients.",
+    "eligibility": ["Core Java", "OOPs", "SQL"]
+  },
+  {
+    "id": 52,
+    "title": "Frontend Developer",
+    "company": "TCS",
+    "location": "Bangalore",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "4 LPA",
+    "description": "Develop UI components for internal web applications.",
+    "eligibility": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 53,
+    "title": "Software Engineer",
+    "company": "Infosys",
+    "location": "Pune",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "5.5 LPA",
+    "description": "Work on full software development lifecycle activities.",
+    "eligibility": ["Programming basics", "Problem solving", "SDLC"]
+  },
+  {
+    "id": 54,
+    "title": "Backend Developer",
+    "company": "Wipro",
+    "location": "Bangalore",
+    "experience": "3-5 Years",
+    "type": "Full-Time",
+    "salary": "7 LPA",
+    "description": "Build scalable backend services and APIs.",
+    "eligibility": ["Java", "Spring Boot", "Databases"]
+  },
+  {
+    "id": 55,
+    "title": "UI Developer",
+    "company": "HCL",
+    "location": "Chennai",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "5.5 LPA",
+    "description": "Implement UI designs using modern frontend technologies.",
+    "eligibility": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 56,
+    "title": "Data Analyst",
+    "company": "Deloitte",
+    "location": "Hyderabad",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "6.5 LPA",
+    "description": "Analyze datasets and create business insights.",
+    "eligibility": ["SQL", "Excel", "Power BI"]
+  },
+  {
+    "id": 57,
+    "title": "DevOps Engineer",
+    "company": "Amazon",
+    "location": "Bangalore",
+    "experience": "4-6 Years",
+    "type": "Full-Time",
+    "salary": "14 LPA",
+    "description": "Automate deployment pipelines and monitor cloud infrastructure.",
+    "eligibility": ["AWS", "CI/CD", "Docker"]
+  },
+  {
+    "id": 58,
+    "title": "Software Tester",
+    "company": "Cognizant",
+    "location": "Coimbatore",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "3.4 LPA",
+    "description": "Test software applications and report defects.",
+    "eligibility": ["Manual testing", "Test cases", "Bug tracking"]
+  },
+  {
+    "id": 59,
+    "title": "React Developer",
+    "company": "Zoho",
+    "location": "Chennai",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "8 LPA",
+    "description": "Develop reusable React components and frontend logic.",
+    "eligibility": ["React.js", "Hooks", "JavaScript"]
+  },
+  {
+    "id": 60,
+    "title": "System Engineer",
+    "company": "Infosys",
+    "location": "Bangalore",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "3.6 LPA",
+    "description": "Support system operations and application maintenance.",
+    "eligibility": ["OS basics", "Networking", "Troubleshooting"]
+  },
+  {
+    "id": 61,
+    "title": "Java Developer",
+    "company": "TCS",
+    "location": "Pune",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "5 LPA",
+    "description": "Develop and maintain Java applications for enterprise clients.",
+    "eligibility": ["Core Java", "OOPs", "SQL"]
+  },
+  {
+    "id": 62,
+    "title": "Java Developer",
+    "company": "Infosys",
+    "location": "Hyderabad",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "4 LPA",
+    "description": "Assist in development of Java-based systems.",
+    "eligibility": ["Java basics", "Problem solving"]
+  },
+  {
+    "id": 63,
+    "title": "Frontend Developer",
+    "company": "Accenture",
+    "location": "Bangalore",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "6.5 LPA",
+    "description": "Build scalable frontend applications.",
+    "eligibility": ["HTML", "CSS", "JavaScript", "React basics"]
+  },
+  {
+    "id": 64,
+    "title": "Frontend Developer",
+    "company": "TCS",
+    "location": "Kochi",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "5.2 LPA",
+    "description": "Create responsive user interfaces.",
+    "eligibility": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 65,
+    "title": "Backend Developer",
+    "company": "Wipro",
+    "location": "Chennai",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "6.8 LPA",
+    "description": "Develop backend services and APIs.",
+    "eligibility": ["Java", "Spring Boot", "Databases"]
+  },
+  {
+    "id": 66,
+    "title": "Backend Developer",
+    "company": "Cognizant",
+    "location": "Bangalore",
+    "experience": "3-5 Years",
+    "type": "Full-Time",
+    "salary": "7.5 LPA",
+    "description": "Design scalable backend architecture.",
+    "eligibility": ["Java/Python", "Microservices"]
+  },
+  {
+    "id": 67,
+    "title": "Software Tester",
+    "company": "Infosys",
+    "location": "Mysore",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "3.5 LPA",
+    "description": "Execute test cases and report defects.",
+    "eligibility": ["Testing basics", "Attention to detail"]
+  },
+  {
+    "id": 68,
+    "title": "Software Tester",
+    "company": "TCS",
+    "location": "Bangalore",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "4.5 LPA",
+    "description": "Perform manual and regression testing.",
+    "eligibility": ["Manual testing", "Bug tracking"]
+  },
+  {
+    "id": 69,
+    "title": "DevOps Engineer",
+    "company": "Infosys",
+    "location": "Pune",
+    "experience": "3-5 Years",
+    "type": "Full-Time",
+    "salary": "9 LPA",
+    "description": "Manage CI/CD pipelines and deployments.",
+    "eligibility": ["Jenkins", "Docker", "Linux"]
+  },
+  {
+    "id": 70,
+    "title": "DevOps Engineer",
+    "company": "Amazon",
+    "location": "Chennai",
+    "experience": "4-6 Years",
+    "type": "Full-Time",
+    "salary": "15 LPA",
+    "description": "Ensure system scalability and reliability.",
+    "eligibility": ["AWS", "CI/CD", "Monitoring"]
+  },
+  {
+    "id": 71,
+    "title": "Data Analyst",
+    "company": "EY",
+    "location": "Bangalore",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "6 LPA",
+    "description": "Analyze business data and prepare reports.",
+    "eligibility": ["SQL", "Excel", "Power BI"]
+  },
+  {
+    "id": 72,
+    "title": "Data Analyst",
+    "company": "Deloitte",
+    "location": "Mumbai",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "7 LPA",
+    "description": "Create dashboards and insights for stakeholders.",
+    "eligibility": ["SQL", "Tableau", "Analytics"]
+  },
+  {
+    "id": 73,
+    "title": "HR Executive",
+    "company": "Infosys",
+    "location": "Chennai",
+    "experience": "1-2 Years",
+    "type": "Full-Time",
+    "salary": "4.2 LPA",
+    "description": "Support recruitment and HR operations.",
+    "eligibility": ["HR basics", "Communication"]
+  },
+  {
+    "id": 74,
+    "title": "HR Executive",
+    "company": "Reliance",
+    "location": "Ahmedabad",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "5 LPA",
+    "description": "Manage employee engagement and hiring.",
+    "eligibility": ["Recruitment", "Employee relations"]
+  },
+  {
+    "id": 75,
+    "title": "Cloud Engineer",
+    "company": "Google",
+    "location": "Hyderabad",
+    "experience": "3-5 Years",
+    "type": "Full-Time",
+    "salary": "17 LPA",
+    "description": "Build and maintain cloud solutions.",
+    "eligibility": ["GCP", "Linux", "Networking"]
+  },
+  {
+    "id": 76,
+    "title": "Cloud Engineer",
+    "company": "Amazon",
+    "location": "Pune",
+    "experience": "4-6 Years",
+    "type": "Full-Time",
+    "salary": "16 LPA",
+    "description": "Design cloud infrastructure and services.",
+    "eligibility": ["AWS", "Cloud architecture"]
+  },
+  {
+    "id": 77,
+    "title": "System Engineer",
+    "company": "Infosys",
+    "location": "Trivandrum",
+    "experience": "Fresher",
+    "type": "Full-Time",
+    "salary": "3.6 LPA",
+    "description": "Provide system and application support.",
+    "eligibility": ["OS basics", "Troubleshooting"]
+  },
+  {
+    "id": 78,
+    "title": "System Engineer",
+    "company": "TCS",
+    "location": "Nagpur",
+    "experience": "0-2 Years",
+    "type": "Full-Time",
+    "salary": "3.8 LPA",
+    "description": "Assist in IT operations and support.",
+    "eligibility": ["Networking basics", "Customer support"]
+  },
+  {
+    "id": 79,
+    "title": "UI Developer",
+    "company": "HCL",
+    "location": "Noida",
+    "experience": "2-4 Years",
+    "type": "Full-Time",
+    "salary": "6 LPA",
+    "description": "Develop reusable UI components.",
+    "eligibility": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 80,
+    "title": "UI Developer",
+    "company": "Accenture",
+    "location": "Pune",
+    "experience": "1-3 Years",
+    "type": "Full-Time",
+    "salary": "5.8 LPA",
+    "description": "Implement UI designs for web applications.",
+    "eligibility": ["UI frameworks", "JavaScript"]
+  },
+  {
+    "id":81,
+    "title": "UI Developer",
+    "company": "Wipro",
+    "location": "Pune",
+    "experience": "Fresher",
+    "type": "Part-Time",
+    "salary": "5.8 LPA",
+    "description": "Implement UI designs for web applications.",
+    "eligibility": ["UI frameworks", "JavaScript"]
+  }
+]
+
+
+
+
+

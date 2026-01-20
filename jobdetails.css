@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+}
+
+/*header */
+
+header,#nav2,ul,li{
+    background-color:#021229 ;
+    display:flex;
+    cursor: pointer; 
+}
+
+header{
+   justify-content: space-between;
+   margin-bottom:3rem;
+}
+a{
+    color: white;
+    text-decoration: none; 
+}
+
+a:hover{
+    color: red;
+}
+#logo{
+    height: 6rem;
+    width: 13rem;
+}
+#nav2{
+   align-items:center;  
+   margin-right:2rem;
+}
+
+#nav2 ul{
+    gap:2rem;
+}
+
+
+#desc {
+    width:80%;
+    height:100vh;
+    margin:5rem;
+    background-color: #ffffff;
+    padding: 1rem 1.5rem;
+    border-radius:1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+#desc h1 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+#desc h2 {
+    font-size: 20px;
+    color: #555;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+table {
+    margin:5em;
+    width:70%;
+    border-collapse: collapse;
+
+}
+
+thead {
+    background-color: #f0f3f6;
+}
+
+thead th {
+    text-align: left;
+    padding: 1em;
+    font-size: 0.9em;
+    color: #444;
+    border-bottom: 0.2em solid #ddd;
+}
+
+tbody tr {
+    padding:1em;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody td {
+    padding:2em;
+    font-size: 15px;
+    color: #333;
+}
+
+
+tbody td:first-child {
+    font-weight: 600;
+    color: #111;
+    width: 30%;
+}
+
+tbody td:last-child {
+    color: #555;
+}
+
+.actions {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.apply-btn {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+
+.save-btn {
+    background-color: #e5e7eb;
+    color: #111;
+}
+
+
+footer {
+    background-color: #021229;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}

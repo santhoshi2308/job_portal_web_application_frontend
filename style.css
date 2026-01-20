@@ -1,0 +1,175 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+   
+}
+ article{
+
+}
+
+/*header */
+
+header,#nav2,ul,li{
+    background-color:#021229 ;
+    display:flex;
+    cursor: pointer; 
+}
+
+header{
+   justify-content: space-between;
+   margin-bottom:3rem;
+}
+a{
+    color: white;
+    text-decoration: none; 
+}
+
+a:hover{
+    color: red;
+}
+#logo{
+    height: 6rem;
+    width: 13rem;
+}
+#nav2{
+   align-items:center;  
+   margin-right:2rem;
+}
+
+#nav2 ul{
+    gap:2rem;
+}
+/* filter */
+#filter{
+    position: fixed;
+    top: 0;
+    right: -100rem;
+ width:20%;
+ padding:1rem 0rem 1rem 1rem;
+ background-color:#021229 ;
+ text-align: center;
+  height: 100vh;
+}
+
+#filter.active {
+    right: 0;
+}
+
+#filterform{
+    margin-top:1rem;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+}
+
+.select{
+    width: 80%;
+    padding: 0.8rem 1rem; 
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc; 
+}
+
+#filterbtn{
+    width: 80%;
+    background-color: green;
+    padding: 0.8rem 1rem; 
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    border: none;
+}
+
+/* main */
+main{
+
+}
+#search{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+#search>input{
+    width:40rem;        
+    padding: 0.8rem 1rem; 
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc; 
+}
+
+#filtericon{ 
+    cursor: pointer;     
+    padding: 0.5rem 0rem;
+}
+
+.fa-solid{
+    font-size:2rem;
+}
+
+#cards{
+    margin-top: 2rem;
+ display:grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap:5rem;
+}
+
+.card{
+  background-color: #c6cde2; 
+    padding:2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.08);
+    border: 1px solid #e0e3eb;
+}
+.job-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #021229;
+}
+
+.job-company {
+  font-size: 1rem;
+  color: #555;
+  font-weight: 500;
+}
+
+
+.job-exp{
+  font-size: 0.9rem;
+  width: fit-content;
+  padding: 0.25rem 0.6rem;
+  background-color: #e8f0ff;
+  color: #0033aa;
+  border-radius: 1rem;
+  font-weight: 500;
+}
+
+#actions{
+    margin-top:1rem;
+    display: flex;
+    justify-content: space-around;
+    gap:0.5rem;
+}
+.cardbtn{
+     padding: 0.9rem 1rem;
+     border-radius: 0.5rem;
+    border: 1px solid #ccc; 
+    background-color:rgba(113, 113, 171, 0.908);
+    cursor: pointer;
+}
+
+/* footer */
+
+footer {
+    background-color: #021229;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}
+
+
+/* job details */

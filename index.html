@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+    <link rel="stylesheet" href="./fontawesome.css">
+
+</head>
+<body>
+    <article>
+        <header>
+            <nav id="nav1">
+                 <img src="./media/ChatGPT Image Dec 27, 2025, 07_06_35 PM.png" alt="portal logo" id="logo">
+            </nav>
+            <nav id="nav2">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="savedjobs.html">Saved Jobs</a></li>
+                    <li><a href="signin.html">SignIn</a></li>
+                    <li><a href="signup.html">SignUp</a></li>
+                    <li><a href="index.html" id="signout">Signout</a></li>
+                </ul>
+            </nav>
+              <nav id="filter">
+        <form action="" id="filterform">
+            <select id="location" class="select">
+                <option value="">Select Location</option>
+            </select>
+            <select id="experience" class="select">
+                <option value="" >Select Experience</option>
+            </select>
+            <select id="jobtype" class="select">
+                <option value="">Select JobType</option>
+            </select>
+            <select id="company" class="select">
+                <option value="">Select company</option>
+            </select>
+            <button id="filterbtn">show results</button>
+        </form>
+            </nav>
+        </header>
+        <main>
+            <div id="message"></div>
+            <div id="search">
+           <input type="text" placeholder="Search by job title or company...." id="searchInput" >
+            <i class="fa-solid fa-filter" id="filtericon"></i>
+            </div>
+            <div id="cards">
+                     
+            </div>
+
+        
+        </main>
+        <footer>
+           <p>&copy; 2025 HireNest. All rights reserved.</p>
+        </footer>
+    </article>
+    <script src="./api.js"></script>
+    <script src="./search.js"></script>
+</body>
+</html>

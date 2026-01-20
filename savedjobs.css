@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/*header */
+
+header,#nav2,ul,li{
+    background-color:#021229 ;
+    display:flex;
+    cursor: pointer; 
+}
+
+header{
+   justify-content: space-between;
+   margin-bottom:3rem;
+}
+a{
+    color: white;
+    text-decoration: none; 
+}
+
+a:hover{
+    color: red;
+}
+#logo{
+    height: 6rem;
+    width: 13rem;
+}
+#nav2{
+   align-items:center;  
+   margin-right:2rem;
+}
+
+#nav2 ul{
+    gap:2rem;
+}
+
+main {
+    padding: 2rem;
+    min-height:100vh;
+    background-color: #f7f9fc;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Message section */
+main #message {
+    text-align: center;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Saved jobs wrapper */
+main #savedjobs {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Table styling */
+main table {
+     width: 100%;
+    font-size: 0.9rem;
+}
+
+/* Table header */
+main thead {
+    background-color: #1f3c88;
+    color: #ffffff;
+}
+
+main th,
+main td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* Buttons */
+main button {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+/* Apply button */
+main button#apply {
+    background-color: #28a745;
+    color: #fff;
+}
+
+main button#apply:hover {
+    background-color: #218838;
+}
+
+/* Remove button */
+main button#remove {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+main button#remove:hover {
+    background-color: #c82333;
+}
+
+/* footer */
+
+footer {
+    background-color: #021229;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}

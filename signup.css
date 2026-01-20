@@ -1,0 +1,106 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer container */
+#container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Signup card */
+#cont {
+  background: #ffffff;
+  width: 380px;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+#cont h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e3c72;
+}
+
+/* Labels */
+#cont label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs */
+#cont input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#cont input:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+/* Button */
+#cont button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2a5298;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#cont button:hover {
+  background-color: #1e3c72;
+}
+
+/* Message */
+#message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: red;
+}
+
+/* Login link */
+#cont p {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+#cont p a {
+  color: #2a5298;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#cont p a:hover {
+  text-decoration: underline;
+}
